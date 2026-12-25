@@ -1,0 +1,38 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_i_138_3634)">
+<path d="M12.9963 5.32929C13.0593 5.39229 13.0147 5.5 12.9256 5.5H9.71254C9.41136 5.5 9.16718 5.25565 9.16699 4.95459V1.74142C9.16699 1.65233 9.27471 1.60771 9.3377 1.67071L12.9963 5.32929Z" fill="#0F172A"/>
+</g>
+<g filter="url(#filter1_ii_138_3634)">
+<path d="M8.06699 1.33301C8.12222 1.33301 8.16699 1.37778 8.16699 1.43301V5C8.16717 5.82828 8.83867 6.5 9.66699 6.5H13.233C13.2882 6.5 13.333 6.54477 13.333 6.6V13.333C13.333 13.6866 13.1924 14.0263 12.9424 14.2764C12.6924 14.5262 12.3534 14.667 12 14.667H4C3.64656 14.667 3.30763 14.5262 3.05762 14.2764C2.80757 14.0263 2.66699 13.6866 2.66699 13.333V2.66699C2.66699 2.31337 2.80757 1.97368 3.05762 1.72363C3.30764 1.47378 3.64652 1.33301 4 1.33301H8.06699Z" fill="#0F172A"/>
+</g>
+<defs>
+<filter id="filter0_i_138_3634" x="8.66699" y="1.64111" width="4.35876" height="4.85889" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-0.5" dy="1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_138_3634"/>
+</filter>
+<filter id="filter1_ii_138_3634" x="1.66699" y="0.333008" width="12.666" height="15.334" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="0.5" operator="erode" in="SourceAlpha" result="effect1_innerShadow_138_3634"/>
+<feOffset dx="1" dy="1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_138_3634"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="erode" in="SourceAlpha" result="effect2_innerShadow_138_3634"/>
+<feOffset dx="-1" dy="-1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_138_3634" result="effect2_innerShadow_138_3634"/>
+</filter>
+</defs>
+</svg>
